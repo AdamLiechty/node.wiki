@@ -2,6 +2,14 @@
 
 Node.js is a JavaScript runtime built on [Chrome's V8 JavaScript engine](https://developers.google.com/v8/). Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient. Node.js' package ecosystem, npm, is the largest ecosystem of open source libraries in the world.
 
+## Key points in node source
+
+- [NativeModule.wrapper](https://github.com/nodejs/node/blob/08166cb99a880cdb6a61d3c1ff4765144cd81451/src/node.js#L955)
+- [Module.wrapper](https://github.com/nodejs/node/blob/9148114c93861359a502801499d4c26d0b761174/lib/module.js#L43)
+- [_compile wrapper](https://github.com/nodejs/node/blob/9148114c93861359a502801499d4c26d0b761174/lib/module.js#L402)
+- [Native extension for .js](https://github.com/nodejs/node/blob/9148114c93861359a502801499d4c26d0b761174/lib/module.js#L430)
+
+
 ## Links:
 
 * [Website](https://nodejs.org/)
