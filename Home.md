@@ -8,7 +8,7 @@ Node.js is a JavaScript runtime built on [Chrome's V8 JavaScript engine](https:/
 - [Module.wrapper](https://github.com/nodejs/node/blob/9148114c93861359a502801499d4c26d0b761174/lib/module.js#L43)
 - [_compile wrapper](https://github.com/nodejs/node/blob/9148114c93861359a502801499d4c26d0b761174/lib/module.js#L402)
 - [Native extension for .js](https://github.com/nodejs/node/blob/9148114c93861359a502801499d4c26d0b761174/lib/module.js#L430)
-
+- [Module.runMain](https://github.com/nodejs/node/blob/9148114c93861359a502801499d4c26d0b761174/lib/module.js#L455)
 
 ## Links:
 
